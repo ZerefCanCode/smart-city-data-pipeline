@@ -1,0 +1,12 @@
+# Credentials
+config.py
+.env
+
+# Python 
+__pycache__/
+*.py[cod]
+
+# Local Data/Spark
+checkpoint/
+output/
+.ipynb_checkpoints/
